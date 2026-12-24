@@ -42,7 +42,7 @@ export const jobs = [
       'Lead a team of 4–5 developers, managing sprint planning, task allocation, and feature delivery.',
       'Own the end-to-end development of the enterprise Inspection module.',
       'Built the Attendance Management System backend, including employee, shift, and reporting schemas and REST APIs for tracking and real-time analytics.',
-      'Helping break a monolithic application into microservices, a migration now in progress.',
+      'Helped break a monolithic application into microservices, now running in production.',
       'Reduced critical API response times from approximately 20 seconds to under one second.',
       'Reduced database load by approximately 50% through Redis caching and SQL query optimization.',
       'Designed and developed scalable RESTful APIs using Java and Spring Boot.',
@@ -121,10 +121,10 @@ export const cases = [
     results: ['API response time reduced from 20 seconds to under one second.', 'Approximately 95% improvement in response time.', 'Reduced database workload.', 'Improved application responsiveness.'],
   },
   {
-    name: 'Breaking a Monolith into Microservices', status: 'In progress', resultsTitle: 'Goals',
+    name: 'Breaking a Monolith into Microservices', status: 'Running in production',
     problem: 'Growing application complexity made independent feature development and maintenance increasingly difficult.',
-    approach: ['Identifying service boundaries.', 'Separating business responsibilities.', 'Developing independent REST APIs.', 'Implementing asynchronous communication.', 'Coordinating integration with existing services.'],
-    results: ['Better modularity.', 'Simpler maintenance.', 'Clearer separation of responsibilities.', 'More independent feature development.'],
+    approach: ['Identified service boundaries.', 'Separated business responsibilities.', 'Developed independent REST APIs.', 'Implemented asynchronous communication.', 'Coordinated integration with existing services.'],
+    results: ['Improved modularity.', 'Simplified maintenance.', 'Improved separation of responsibilities.', 'Enabled more independent feature development.'],
   },
   {
     name: 'Asynchronous Notification System',

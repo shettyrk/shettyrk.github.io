@@ -180,7 +180,7 @@ export default function App() {
                   <div className="mt-8 grid gap-8 md:grid-cols-3">
                     <div><h4 className="mb-3 text-lg font-bold">Problem</h4><p className="text-soft">{c.problem}</p></div>
                     <div><h4 className="mb-3 text-lg font-bold">My Approach</h4><Dots items={c.approach} className="text-soft" /></div>
-                    <div><h4 className="mb-3 text-lg font-bold text-accent-ink">{c.resultsTitle ?? 'Results'}</h4><Dots items={c.results} /></div>
+                    <div><h4 className="mb-3 text-lg font-bold text-accent-ink">Results</h4><Dots items={c.results} /></div>
                   </div>
                 </Rise>
               </article>
