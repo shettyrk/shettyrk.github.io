@@ -41,6 +41,7 @@ export const jobs = [
     points: [
       'Lead a team of 4–5 developers, managing sprint planning, task allocation, and feature delivery.',
       'Own the end-to-end development of the enterprise Inspection module.',
+      'Built the Attendance Management System backend, including employee, shift, and reporting schemas and REST APIs for tracking and real-time analytics.',
       'Contributed to migrating application functionality from a monolithic architecture to microservices.',
       'Reduced critical API response times from approximately 20 seconds to under one second.',
       'Reduced database load by approximately 50% through Redis caching and SQL query optimization.',
@@ -91,6 +92,12 @@ export const projects = [
     tech: ['Java', 'Spring Boot', 'MySQL', 'Redis', 'RabbitMQ', 'JasperReports', 'Docker'],
   },
   {
+    name: 'Attendance Management System', kind: 'Professional Project at Sclera',
+    text: 'A backend application designed to manage employee attendance, working hours, and attendance records efficiently.',
+    features: ['Employee check-in and checkout', 'Working hours calculation', 'Attendance tracking', 'Dynamic filtering', 'Pagination and sorting', 'Type-safe SQL queries'],
+    tech: ['Java', 'Spring Boot', 'jOOQ', 'MySQL'],
+  },
+  {
     name: 'ChitChat – Messaging Application', kind: 'Personal Project', status: 'In development',
     text: 'A microservices-based messaging application designed to explore real-time communication, distributed systems, and cloud deployment.',
     featuresTitle: 'Key features and planned capabilities',
@@ -103,12 +110,6 @@ export const projects = [
     text: 'A multi-tenant application architecture designed to support multiple organizations while maintaining database-level data isolation.',
     features: ['Database-per-tenant architecture', 'Dynamic database routing', 'Centralized tenant registry', 'Tenant identification through request headers', 'Shared tenant context library', 'Independent user, billing, and notification services', 'API Gateway', 'Docker Compose orchestration'],
     tech: ['Java 17', 'Spring Boot 3', 'Hibernate 6', 'MySQL', 'Docker'],
-  },
-  {
-    name: 'Attendance Management System', kind: 'Personal Project', status: 'Proof of concept',
-    text: 'A backend application designed to manage employee attendance, working hours, and attendance records efficiently.',
-    features: ['Employee check-in and checkout', 'Working hours calculation', 'Attendance tracking', 'Dynamic filtering', 'Pagination and sorting', 'Type-safe SQL queries'],
-    tech: ['Java', 'Spring Boot', 'jOOQ', 'MySQL'],
   },
 ]
 

@@ -47,7 +47,7 @@ function Project({ p }) {
   const id = p.name.replace(/\W+/g, '-').toLowerCase()
   return (
     <article className="flex h-full flex-col rounded-2xl border border-rule bg-bg p-6 transition-colors hover:border-accent-ink sm:p-8">
-      <p className="text-soft">{p.kind}, <span className="font-medium text-accent-ink">{p.status.toLowerCase()}</span></p>
+      <p className="text-soft">{p.kind}{p.status && <>, <span className="font-medium text-accent-ink">{p.status.toLowerCase()}</span></>}</p>
       <h3 className="mt-2 text-2xl font-bold">{p.name}</h3>
       <p className="mt-3 text-soft">{p.text}</p>
       <p className="mt-5 font-mono text-sm leading-relaxed">{p.tech.join(', ')}</p>
