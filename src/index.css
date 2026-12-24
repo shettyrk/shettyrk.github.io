@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+
+/* Colours swap with the theme class on <html>, so components need no dark: variants. */
+:root {
+  color-scheme: dark;
+  --bg: #0a0a0a; --panel: #111827; --rule: #263244;
+  --ink: #ffffff; --soft: #94a3b8;
+  --accent: #10b981; --accent-ink: #10b981; --on-accent: #04150e;
+  --line-b: #38bdf8; --line-c: #fbbf24;
+}
+:root.light {
+  color-scheme: light;
+  --bg: #ffffff; --panel: #f1f5f4; --rule: #d3dcd9;
+  --ink: #0a0a0a; --soft: #475569;
+  --accent: #10b981; --accent-ink: #047857; --on-accent: #04150e;
+  --line-b: #0284c7; --line-c: #d97706;
+}
+@theme inline {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --color-bg: var(--bg); --color-panel: var(--panel); --color-rule: var(--rule);
+  --color-ink: var(--ink); --color-soft: var(--soft);
+  --color-accent: var(--accent); --color-accent-ink: var(--accent-ink); --color-on-accent: var(--on-accent);
+}
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+  body { @apply bg-bg text-ink font-sans antialiased; overflow-x: clip; }
+  h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 3px; }
+}
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-rule px-5 font-semibold transition-colors hover:border-accent-ink; }
+  .btn-main { @apply border-accent bg-accent text-on-accent hover:bg-emerald-400; }
+  .link { @apply inline-flex min-h-11 items-center gap-1.5 font-semibold text-accent-ink underline-offset-4 hover:underline; }
+  .field { @apply mt-2 w-full rounded-lg border border-rule bg-bg px-4 py-3 text-base text-ink; }
+  .dots > li { @apply relative pl-5; }
+  .dots > li::before { content: ''; @apply absolute left-0 top-[0.62em] size-1.5 rounded-full bg-accent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
